@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.1.48](https://github.com/iOfficeAI/AionCore/compare/v0.1.47...v0.1.48) (2026-07-16)
+
+
+### Features
+
+* **agents:** add Pi coding agent as builtin ACP agent ([#618](https://github.com/iOfficeAI/AionCore/issues/618)) ([0b9b3a8](https://github.com/iOfficeAI/AionCore/commit/0b9b3a882712f555e60fd33c027b604471df25c7))
+
+
+### Bug Fixes
+
+* **agents:** honor login PATH and validate builtin CLIs ([#622](https://github.com/iOfficeAI/AionCore/issues/622)) ([3190be1](https://github.com/iOfficeAI/AionCore/commit/3190be1fae7e15be98f5f963e57a54fdee87029e))
+* **assistant:** canonicalize rule file storage ([#625](https://github.com/iOfficeAI/AionCore/issues/625)) ([020a27a](https://github.com/iOfficeAI/AionCore/commit/020a27a77aeb2b5be7a2b4380aab8ae2686311c4))
+
+
+### Code Refactoring
+
+* **runtime:** remove legacy Bun runtime support ([#623](https://github.com/iOfficeAI/AionCore/issues/623)) ([01b5eed](https://github.com/iOfficeAI/AionCore/commit/01b5eed0db886e05b652c4633c9acd337087e1ab))
+
 ## [0.1.47](https://github.com/iOfficeAI/AionCore/compare/v0.1.46...v0.1.47) (2026-07-14)
 
 
